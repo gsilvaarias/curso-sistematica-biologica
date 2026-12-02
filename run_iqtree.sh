@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Directorio base donde están los archivos fasta con los alineamientos
-INPUT_DIR="04_alignments/03_trimmed/04_unfiltered/04_misc_DNA/01_matches/"
+INPUT_DIR="04_alignments/03_trimmed/06_informed/04_misc_DNA/01_matches/"
 # Directorio base donde quedan los archivos de salida de iqtree
 OUTPUT_DIR="05_trees/"
 
