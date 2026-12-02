@@ -26,11 +26,8 @@ done
 
 echo "Árboles génicos concatenados en $GENE_TREES_FILE"
 
-# generar archivo mapping.txt
-python get_tree_tips.py
-
 # Ejecuta ASTRAL-Pro 3 en C++ para inferir el árbol de especies
-astral-pro3 -i "$GENE_TREES_FILE" -o "$OUTPUT_DIR/species_tree.tre" -a 04_alignments/captus-align_astral-pro.tsv -u 3
+ASTER-Linux/bin/astral-pro3 -i "$GENE_TREES_FILE" -o "$OUTPUT_DIR/species_tree.tre" -a 04_alignments/captus-align_astral-pro.tsv -u 3
 
 echo "Análisis completado. Árbol de especies guardado en $OUTPUT_DIR/species_tree.tre"
 
